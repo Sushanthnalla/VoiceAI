@@ -1,0 +1,4 @@
+Harshu is a 2nd year BTech CSE student.
+He is building a local AI assistant using Ollama.
+He wants speed and no API limits.
+He lives in Chennai.
